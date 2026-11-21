@@ -16,7 +16,7 @@ html{-webkit-tap-highlight-color:transparent}
 *{-webkit-tap-highlight-color:transparent}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <!-- fonts are self-hosted (fonts/fonts.css, latin + cyrillic woff2): Google Fonts is not always reachable for visitors -->
 <link rel="preload" href="fonts/Unbounded-800-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/Unbounded-300-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Tektur-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="i18n.css">
 <style>
@@ -38,7 +38,7 @@ html{-webkit-tap-highlight-color:transparent}
   --barbg:rgba(227,230,235,.97);
   --glow:#ffae57;
   --glow-soft:rgba(255,174,87,.7);
-  --f-display:"Unbounded","Arial Black","PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  --f-display:"Tektur","Noto Sans SC Display","PingFang SC","Microsoft YaHei","Noto Sans SC","Arial Black",system-ui,sans-serif;
   --f-body:"Golos Text","Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
   --f-mono:"JetBrains Mono",ui-monospace,Menlo,"PingFang SC","Microsoft YaHei",monospace;
   --g:clamp(16px,4vw,40px);
@@ -103,7 +103,7 @@ section{padding-block:clamp(36px,4.5vw,72px)}
 
 /* type */
 .eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;color:var(--ink-2)}
-h2{margin:0;font-family:var(--f-display);font-weight:600;font-size:clamp(26px,3.4vw,42px);line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
+h2{margin:0;font-family:var(--f-display);font-weight:800;font-size:clamp(26px,3.4vw,42px);line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
 h3{margin:0;font-family:var(--f-display);font-weight:600;font-size:18px;letter-spacing:-.015em}
 p{margin:0;max-width:56ch;text-wrap:pretty}
 .muted{color:var(--ink-2)}
@@ -187,15 +187,10 @@ p{margin:0;max-width:56ch;text-wrap:pretty}
 .screen::after{content:"";position:absolute;inset:-1px;background:linear-gradient(to top,var(--bg) calc(var(--rad) + 2px),color-mix(in srgb,var(--bg) 26%,transparent) 55%,transparent);pointer-events:none}
 .hero-copy{position:relative;z-index:1;max-width:760px}
 .screen .btn:not(.solid){color:var(--ink)}
-.title{margin:0 0 clamp(14px,2vw,22px);font-family:var(--f-display);font-size:clamp(40px,9vw,120px);line-height:.95;letter-spacing:-.045em}
-/* hollow outline drawn around the whole letter shape, so overlapping glyph contours stay hidden */
-.title .o{display:block;font-weight:300;color:transparent;--ink:var(--hero-better);
-  text-shadow:1.60px 0 0 var(--ink),1.48px .61px 0 var(--ink),1.13px 1.13px 0 var(--ink),.61px 1.48px 0 var(--ink),0 1.60px 0 var(--ink),-.61px 1.48px 0 var(--ink),-1.13px 1.13px 0 var(--ink),-1.48px .61px 0 var(--ink),-1.60px 0 0 var(--ink),-1.48px -.61px 0 var(--ink),-1.13px -1.13px 0 var(--ink),-.61px -1.48px 0 var(--ink),0 -1.60px 0 var(--ink),.61px -1.48px 0 var(--ink),1.13px -1.13px 0 var(--ink),1.48px -.61px 0 var(--ink)}
-/* at this tight tracking the two t crossbars touch and the outline traces them as one bar: open the pair */
-.title .o .tt{margin-left:.07em}
-/* the thin B has a wider left side-bearing than the bold V: pull "Better" left so both start on one line */
-.title .o{margin-left:-.07em}
-.title .s{display:block;font-weight:800;color:var(--title);text-shadow:none}
+.title{margin:0 0 clamp(14px,2vw,22px);font-family:"Unbounded",var(--f-display);font-weight:800;font-size:clamp(40px,9vw,120px);line-height:.95;letter-spacing:-.045em}
+.title .o,.title .s{display:block;text-shadow:none}
+.title .o{color:var(--hero-better)}
+.title .s{color:var(--title)}
 .tag{font-family:var(--f-mono);font-size:12px;letter-spacing:.04em;color:#dde1e8;margin:0 0 clamp(18px,2.4vw,28px)}
 .lead{font-size:clamp(16px,1.4vw,19px);margin-bottom:26px;max-width:52ch;color:var(--ink)}
 .player{position:relative;z-index:1;display:flex;align-items:center;gap:12px;margin-left:auto}
@@ -259,7 +254,7 @@ p{margin:0;max-width:56ch;text-wrap:pretty}
 
 /* description: an intro line, then the features as an accordion in two columns */
 .intro{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:end;margin-bottom:clamp(24px,3vw,36px)}
-.big-line{font-family:var(--f-display);font-weight:600;font-size:clamp(20px,2vw,26px);line-height:1.2;letter-spacing:-.02em}
+.big-line{font-family:var(--f-display);font-weight:800;font-size:clamp(20px,2vw,26px);line-height:1.2;letter-spacing:-.02em}
 .acc-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,18px);align-items:start}
 .acc{display:grid;gap:clamp(14px,1.6vw,18px)}
 .acc-item{border-radius:24px;background:var(--bg);box-shadow:6px 6px 14px var(--lo),-6px -6px 14px var(--hi);transition:box-shadow .35s var(--io),background-color .5s var(--io)}
@@ -547,7 +542,6 @@ p{margin:0;max-width:56ch;text-wrap:pretty}
 .prev .mcname{--mc-1:#6575ff}
 .prev.has-img .prev-shade{display:block}
 .prev.has-img .prev-meta{color:#c9ced8}
-.prev.has-img .btn.prev-dl{background:#ffffff;color:#14161b;box-shadow:0 6px 16px rgba(0,0,0,.35)}
 
 
 /* GitHub and Discord fill with their colour from the bottom up on hover, and drain back down */
@@ -784,7 +778,7 @@ p{margin:0;max-width:56ch;text-wrap:pretty}
   filter:drop-shadow(0 18px 24px rgba(0,0,0,.35))}
 #sc > main{position:relative;z-index:1}
 </style>
-<link rel="stylesheet" href="accent.css?v=20261109-spatial-glow">
+<link rel="stylesheet" href="accent.css?v=20261121-dialog-surface">
 </head>
 <body>
 <div class="pl" id="pl" aria-hidden="true"><i></i></div>
@@ -819,7 +813,7 @@ p{margin:0;max-width:56ch;text-wrap:pretty}
       <div class="screen ld" id="screen" style="--i:0">
         <span class="layer on" style="background-image:url('shots/cover.webp')"></span><span class="layer"></span>
         <div class="hero-copy">
-          <h1 class="title"><span class="o ld" style="--i:1">Bet<span class="tt">t</span>er</span><span class="s ld" style="--i:2">Voxels</span></h1>
+          <h1 class="title"><span class="o ld" style="--i:1">Better</span><span class="s ld" style="--i:2">Voxels</span></h1>
           <div class="ld" style="--i:3">
             <p class="lead">Шейдер для Minecraft на основе Rethinking Voxels и Complementary: освещение с трассировкой путей, объёмные облака и вода с рябью.</p>
             <div class="btns">

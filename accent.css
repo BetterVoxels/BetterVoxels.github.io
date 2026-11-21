@@ -26,13 +26,12 @@
 .prev-img,.prev-shade{border-radius:inherit}
 .dl-action{position:relative;flex:none;display:grid;isolation:isolate;--dl-ok:#13b653;--dl-glow:#1bd96a}
 .dl-action .btn.prev-dl{
-  --dl-glass:#1e2127;--dl-glass-ink:#f2f4f7;
   background:transparent;
-  color:var(--dl-glass-ink);
+  color:var(--ink);
   box-shadow:none;
 }
 .dl-base{position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;
-  background:var(--dl-glass)}
+  background:var(--bg)}
 .dl-action .btn.prev-dl::after{
   content:"";position:absolute;inset:0;z-index:4;border-radius:inherit;pointer-events:none;
   background:none;
