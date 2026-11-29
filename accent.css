@@ -1,5 +1,5 @@
 /* Soft glow on the three bottom download actions. */
-.dlbtns .btn.mr{--download-glow:#1bd96a}
+.dlbtns .btn.mr{--download-glow:light-dark(#626262,#a6a6a6)}
 .dlbtns .btn.cf{--download-glow:#f16436}
 .dlbtns .btn.solid{--download-glow:var(--accent);background:var(--accent);color:#fff}
 .dlbtns .btn:is(.mr,.cf,.solid){
@@ -8,13 +8,13 @@
     inset 0 1px 0 color-mix(in srgb,#fff 22%,transparent);
 }
 @media(hover:hover){
-  .dlbtns .btn:is(.mr,.cf,.solid):hover{
+  .dlbtns .btn:is(.cf,.solid):hover{
     box-shadow:0 5px 19px color-mix(in srgb,var(--download-glow) 48%,transparent),
       0 12px 36px color-mix(in srgb,var(--download-glow) 25%,transparent),
       inset 0 1px 0 color-mix(in srgb,#fff 28%,transparent);
   }
 }
-.dlbtns .btn:is(.mr,.cf,.solid):active{
+.dlbtns .btn:is(.cf,.solid):active{
   box-shadow:0 2px 9px color-mix(in srgb,var(--download-glow) 32%,transparent),
     0 5px 18px color-mix(in srgb,var(--download-glow) 15%,transparent),
     inset 0 1px 0 color-mix(in srgb,#fff 18%,transparent);
